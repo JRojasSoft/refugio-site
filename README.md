@@ -2,6 +2,8 @@
 
 Simple single page brochure like static site for el refugio residential project information.
 
+<a target="_blank" href="https://residencialelrefugio.do/">Residencial el Refugio Site</a>
+
 <details>
 <summary>Mobile views</summary>
 
@@ -13,4 +15,15 @@ Simple single page brochure like static site for el refugio residential project 
 
 <img width="230" height="512" alt="Mobile View Gallery" src="https://github.com/user-attachments/assets/6a5fe02c-f9ab-447d-b6a9-24f8516258dc" />
 <img width="230" height="512" alt="Mobile View Contact" src="https://github.com/user-attachments/assets/bd8b9479-75e8-44f9-b616-dde1c6827dd9" />
+</details>
+
+
+<details>
+<summary>Desktop views</summary>
+  
+<img width="1609" height="1021" alt="Screenshot 2026-07-18 111117" src="https://github.com/user-attachments/assets/c4919468-00ac-4b2a-8489-8a11ca7e2367" />
+<img width="1256" height="806" alt="Screenshot 2026-07-18 111345" src="https://github.com/user-attachments/assets/63266511-b53c-4802-9126-3da67a82b2f2" />
+<img width="1261" height="804" alt="Screenshot 2026-07-18 111356" src="https://github.com/user-attachments/assets/f2c78a9c-8cdf-4d65-9583-06969d61bcde" />
+<img width="1257" height="808" alt="Screenshot 2026-07-18 111407" src="https://github.com/user-attachments/assets/8684b1ec-e8ba-48cd-8f20-f004743e6ce2" />
+
 </details>
